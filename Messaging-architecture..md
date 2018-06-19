@@ -53,7 +53,7 @@ protocol: {
 
 message: {
     mtype: "SomethingLikeTorrent",
-    mcompression: "gzip"
+    mcompression: "gzip",
     mlength: 121312210, //Note, that this size after compression!
     mbody: <Message>
 }
