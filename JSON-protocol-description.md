@@ -10,10 +10,14 @@ client_details: {
     csys: "Ubuntu_16.04",
     ctype: "desktop"
 },
+network: {
+    peerlist: ["127.0.0.1", "123.123.0.132", "192.23.234.1", "cp1.dns-also-work.com", "anotherport.com:7121"]
+},
 message: {
     mtype: "PeerPing",
     mlength: 0,
     mbody: null
+}
 }
 ```
 `protocol` - structure, contains:
