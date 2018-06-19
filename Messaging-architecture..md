@@ -1,4 +1,4 @@
-Every 5 minutes, peer send full ping message:
+Every 5 minutes, peer send full [ping message](JSON-Protocol-Description):
 
 ```javascript
 { 
