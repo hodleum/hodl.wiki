@@ -1,4 +1,4 @@
-We are using [JSON5]( https://json5.org/) to construct our messages.
+We are using [[json5.org|JSON5]] to construct our messages.
 Example:
 
 {
