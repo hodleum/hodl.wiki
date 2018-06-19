@@ -1,1 +1,1 @@
-.
+Main page located [here](https://github.com/hodleum/hodl_cli/wiki/HODL-CLI-Configuration)
