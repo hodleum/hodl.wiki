@@ -12,8 +12,8 @@ client_details: {
     ctype: "desktop"
 },
 network: {
-    peerlist: [...](peers) ,
-    niplist: ["MYIP_1", "MYIP_2", "MYIPv6", "MYDNS"]
+    peerlist: ...,
+    niplist:  ...
 },
 message: {
     mtype: "PeerPing",
