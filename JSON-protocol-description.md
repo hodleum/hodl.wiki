@@ -39,7 +39,7 @@ message: {
 
 `network` - structure, contains:
 
-* `peerlist` - list of peer IPs, each element is string
+* `peerlist` - list of peer IPs, each element is string, more about peer system [here](Peer-Structure)
 
 * `niplist` - list of user IPs, each element is string
 
