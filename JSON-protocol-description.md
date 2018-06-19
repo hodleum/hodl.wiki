@@ -1,7 +1,7 @@
-We are using [[json5.org|JSON5]] to construct our messages.
+We are using [JSON5](json5.org) to construct our messages.
 Example:
-
-{
+```
+{ 
 protocol: {
     name: "HODL",
     version: "v0.1-alpha"
@@ -15,3 +15,4 @@ message: {
     mlength: 4096,
     mbody: null
 }
+```
