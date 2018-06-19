@@ -1,4 +1,4 @@
-We are using [JSON5](json5.org) to construct our messages.
+We are using [JSON5](https://json5.org) to construct our messages.
 Example:
 ```javascript
 { 
@@ -12,7 +12,26 @@ client_details: {
 },
 message: {
     mtype: "PeerPing",
-    mlength: 4096,
+    mlength: 0,
     mbody: null
 }
 ```
+`protocol` - structure, contains:
+ 
+* `name` - string, protocol name
+
+* `version` - string, version of protocol
+ 
+`client_details` - structure, contains:
+
+* `csys` - string, name of user OS
+
+* `ctype` - string, can be `desktop`, `mobile`, `IoT`, `Other`
+
+`message` - structure, contains:
+
+* `mtype` - string, type of message
+
+* `mlength` - string, length in bytes of `mbody`
+
+* `mbody` - null or bytes, body of message
