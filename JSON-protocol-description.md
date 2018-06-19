@@ -12,7 +12,7 @@ client_details: {
     ctype: "desktop"
 },
 network: {
-    peerlist: ["127.0.0.1", "123.123.0.132", "192.23.234.1", "cp1.dns-also-work.com", "anotherport.com:7121", "2001:0db8:11a3:09d7:1f34:8a2e:07a0:765d"],
+    peerlist: ... ,
     niplist: ["MYIP_1", "MYIP_2", "MYIPv6", "MYDNS"]
 },
 message: {
