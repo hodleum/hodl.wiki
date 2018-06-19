@@ -4,7 +4,8 @@ Example:
 { 
 protocol: {
     name: "HODL",
-    version: "v0.1-alpha"
+    version: "v0.1-alpha",
+    elemlist: ["protocol", "client_details", "network", "message"]
 },
 client_details: {
     csys : "Ubuntu_16.04",
@@ -26,6 +27,8 @@ message: {
 * `name` - string, protocol name
 
 * `version` - string, version of protocol
+
+* `elemlist` - list, each element defines available structures of this message.
  
 `client_details` - structure, contains:
 
