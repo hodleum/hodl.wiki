@@ -7,7 +7,7 @@ protocol: {
     version: "v0.1-alpha"
 },
 client_details: {
-    csys: "Ubuntu_16.04",
+    csys : "Ubuntu_16.04",
     ctype: "desktop"
 },
 network: {
@@ -32,6 +32,14 @@ message: {
 * `csys` - string, name of user OS
 
 * `ctype` - string, can be `desktop`, `mobile`, `IoT`, `Other`
+
+
+`network` - structure, contains:
+
+* `peerlist` - list of peer IPs, each element is string
+
+* `niplist` - list of user IPs, each element is string
+
 
 `message` - structure, contains:
 
