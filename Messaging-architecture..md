@@ -17,6 +17,7 @@ network: {
 },
 message: {
     mtype: "PeerPing",
+    encoding: "base64",
     mlength: 0,
     mbody: null
 }
@@ -34,6 +35,7 @@ protocol: {
 
 message: {
     mtype: "BlockchainRequest",
+    encoding: "base64"
     mlength: 0,
     mbody: <Message>
 }
@@ -54,6 +56,7 @@ protocol: {
 message: {
     mtype: "SomethingLikeTorrent",
     mcompression: "gzip",
+    encoding: "b+gzip"
     mlength: 121312210, //Note, that this size after compression!
     mbody: <Message>
 }
