@@ -18,6 +18,7 @@ network: {
 message: {
     mtype: "PeerPing",
     mlength: 0,
+    encoding: "base64" //can be base64, unicode, b+gzip
     mbody: null
 }
 }
