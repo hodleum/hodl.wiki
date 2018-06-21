@@ -2,19 +2,9 @@ Every 5 minutes, peer send full [ping message](JSON-Protocol-Description):
 
 ```javascript
 { 
-client_details: {
-    csys : "Ubuntu_16.04",
-    ctype: "desktop"
-},
 network: {
     peerlist: ...,
     niplist:  ...
-},
-message: {
-    mtype: "PeerPing",
-    encoding: "base64",
-    mlength: 0,
-    mbody: null
 }
 }
 ```
