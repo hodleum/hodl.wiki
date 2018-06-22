@@ -6,13 +6,13 @@ Example:
 protocol: {
     name: "HODL",
     version: "v0.1-alpha",
-    elemlist: ["protocol", "client_details", "network", "message"]
+    elemlist: ["protocol", "client_details", "message"]
 },
 client_details: {
     csys : "Ubuntu_16.04",
     ctype: "desktop"
 },
-peers: "str(peers)",
+peers: "<value of str(peers)>",
 pubkeys: ["sender's pubkey #1", "sender's pubkey #2"]
 message: {
     type: "sync",
@@ -36,6 +36,8 @@ message: {
 * `csys` - string, name of user OS
 
 * `ctype` - string, can be `desktop`, `mobile`, `IoT`, `Other`
+
+`pubkeys` - list, each element is public key
 
 `message` - structure, contains:
 
