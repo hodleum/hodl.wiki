@@ -1,4 +1,5 @@
 We are using [JSON5](https://json5.org) to construct our messages.
+It is first message in HSock
 Example:
 ```javascript
 { 
@@ -11,15 +12,14 @@ client_details: {
     csys : "Ubuntu_16.04",
     ctype: "desktop"
 },
-network: {
-    peerlist: ... ,
-    niplist: ["MYIP_1", "MYIP_2", "MYIPv6", "MYDNS"]
-},
+peers: "str(peers)",
+pubkeys: ["sender's pubkey #1", "sender's pubkey #2"]
 message: {
-    mtype: "PeerPing",
-    mlength: 0,
+    type: "sync",
     encoding: "base64" //can be base64, unicode, b+gzip
-    mbody: null
+    body: {
+    request: "getblock:14:200"
+    }
 }
 }
 ```
