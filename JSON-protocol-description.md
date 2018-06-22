@@ -37,18 +37,8 @@ message: {
 
 * `ctype` - string, can be `desktop`, `mobile`, `IoT`, `Other`
 
-
-`network` - structure, contains:
-
-* `peerlist` - list of peer IPs, each element is string, more about peer system [here](Peer-Structure)
-
-* `niplist` - list of user IPs, each element is string
-
-
 `message` - structure, contains:
 
-* `mtype` - string, type of message
+* `type` - string, type of message
 
-* `mlength` - string, length in bytes of `mbody`
-
-* `mbody` - null or bytes, body of message
+* `body` - null or bytes, body of message
