@@ -16,7 +16,7 @@ peers: "<value of str(peers)>",
 pubkeys: ["sender's pubkey #1", "sender's pubkey #2"]
 message: {
     type: "sync",
-    encoding: "base64", //can be base64, unicode, b+gzip
+    encoding: "json", //can be base64, json, unicode, b+gzip
     body: {
     request: "getblock:14:200"
     }
